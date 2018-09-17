@@ -5,11 +5,11 @@ Welcome to the first edition of the NA programming guide created after the 2018-
 ## How do I start?
 ### a. Installing Android Studio + Downloading FTC Project
 
-The first step is installing Android Studio. You can download it here. Once downloaded, run it and say yes to whatever it asks you.
+The first step is installing Android Studio. You can download it [here](https://developer.android.com/studio/). Once downloaded, run it and say yes to whatever it asks you.
 
-Next you need to download the custom FIRST base code. You can find the most updated version on their github. Click clone or download -> Download Zip. Extract the file inside of the zip and name it something you will remember.
+Next you need to download the custom FIRST base code. You can find the most updated version on their [GitHub](https://github.com/ftctechnh/ftc_app). Click clone or download -> Download Zip. Extract the file inside of the zip and name it something you will remember.
 
-They have an in-depth setup guide for your android studio here if you get lost.
+They have an in-depth setup guide for your android studio [here](https://github.com/ftctechnh/ftc_app/wiki/Android-Studio-Tutorial) if you get lost.
 ### b. Setting Up Workspace
 
 Once Android Studio is done doing it’s thing, open the file you downloaded from github.
@@ -19,15 +19,14 @@ File -> Open -> “FolderName” and click OK
 
 It will run some stuff in the background. Eventually windows will start to pop up in your bottom right corner or in your console (see picture below) asking you to update or import things (gradel needs a lot of additional files that are not contained within your initial download). Click on them and keep progressing through their windows.
 
-
-
-[Image]
+[[Image]](http://prntscr.com/kvheci)
 
 Once the popups and error messages have gone away, we can continue. 
 
 Under [ FtcRobotController -> java -> org.first -> external ] double click on the basic iterative op mode. Look at your main window and see if there are red lines under anything. If your screen looks like the picture below (no red lines), then you are good to go. If there are red lines, it means something has not been imported correctly, in which case restart Android Studio and see if it prompts you with any more downloads.
 
-[Image]
+[[Image]](http://prntscr.com/kvhf4e)
+
 tl;dr - Red lines = you did something wrong
 
 
