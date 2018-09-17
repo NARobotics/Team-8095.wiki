@@ -40,6 +40,7 @@ tl;dr - Red lines = you did something wrong
 
 
 
+### Useful links I'll write about later.
 http://ftctechnh.github.io/ftc_app/doc/javadoc/index.html
 http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
