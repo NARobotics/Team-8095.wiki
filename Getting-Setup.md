@@ -5,7 +5,8 @@ Welcome to the first edition of the NA programming guide created after the 2018-
 ## How do I start?
 ### a. Installing Android Studio + Downloading FTC Project
 
-#### Zip File
+#### Zip File 
+This is an easier setup, but has the downside of not being able to share your code. I would _highly_ recommend you do the GitHub set up way instead
 The first step is installing Android Studio. You can download it [here](https://developer.android.com/studio/). Once downloaded, run it and say yes to whatever it asks you.
 
 Next you need to download the custom FIRST base code. You can find the most updated version on their [GitHub](https://github.com/ftctechnh/ftc_app). Click clone or download -> Download Zip. Extract the file inside of the zip and name it something you will remember.
