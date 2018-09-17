@@ -5,7 +5,7 @@ Welcome to the first edition of the NA programming guide created after the 2018-
 ## How do I start?
 ### a. Installing Android Studio + Downloading FTC Project
 
-#### Zip File 
+#### _Zip File_ 
 This is an easier setup, but has the downside of not being able to share your code. I would _highly_ recommend you do the GitHub set up way instead
 The first step is installing Android Studio. You can download it [here](https://developer.android.com/studio/). Once downloaded, run it and say yes to whatever it asks you.
 
@@ -13,7 +13,11 @@ Next you need to download the custom FIRST base code. You can find the most upda
 
 They have an in-depth setup guide for your android studio [here](https://github.com/ftctechnh/ftc_app/wiki/Android-Studio-Tutorial) if you get lost.
 
-#### GitHub File
+#### _GitHub File_
+
+https://desktop.github.com/
+
+GitHubDesktop is super useful as it allows you to push/pull changes in mere seconds. Once you downloaded you can login and clone an existing repository (our repository is "Team-8095" under the NARobotics organization). Once cloned, you can open your android studio and open the project from inside of your git folder (C:\My Documents\GitHub\Team-8095). Any change you make in android studio can then be saved and commited using the GitHubDesktop app (requires a description to upload).
 
 ### b. Setting Up Workspace
 
