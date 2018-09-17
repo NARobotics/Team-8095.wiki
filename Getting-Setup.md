@@ -6,7 +6,10 @@ Welcome to the first edition of the NA programming guide created after the 2018-
 # Table of Contents
 ### How do I start
 #### [a. Installing Android Studio + Downloading FTC Project](https://github.com/NARobotics/Team-8095/wiki/Getting-Setup#a-installing-android-studio--downloading-ftc-project-1)
-#### b. Setting Up Workspace
+#### [b. Setting Up Workspace](https://github.com/NARobotics/Team-8095/wiki/Getting-Setup/_edit#b-setting-up-workspace-1)
+
+
+***
 
 ## How do I start?
 ### a. Installing Android Studio + Downloading FTC Project
@@ -48,5 +51,6 @@ tl;dr - Red lines = you did something wrong
 
 ### Useful links I'll write about later.
 http://ftctechnh.github.io/ftc_app/doc/javadoc/index.html
+
 http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
