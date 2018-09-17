@@ -5,7 +5,7 @@ Welcome to the first edition of the NA programming guide created after the 2018-
 
 # Table of Contents
 ### How do I start
-#### a. Installing Android Studio + Downloading FTC Project
+#### [a. Installing Android Studio + Downloading FTC Project](https://github.com/NARobotics/Team-8095/wiki/Getting-Setup#a-installing-android-studio--downloading-ftc-project-1)
 #### b. Setting Up Workspace
 
 ## How do I start?
