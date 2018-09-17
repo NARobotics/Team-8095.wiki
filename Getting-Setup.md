@@ -1,4 +1,5 @@
-# What’s going on here?
+
+# What’s going on here?
 
 Welcome to the first edition of the NA programming guide created after the 2018-2019 season. This will *hopefully* get you to the point where you feel confident enough to get out there a start coding. I promise you it’s not as hard as it looks. I learned 90% of my stuff on the job and now I am here to share it with you. This guide will be filled with links and references so explore to your heart’s desire.
 
