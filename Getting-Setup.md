@@ -3,14 +3,14 @@
 Welcome to the first edition of the NA programming guide created after the 2018-2019 season. This will *hopefully* get you to the point where you feel confident enough to get out there a start coding. I promise you it’s not as hard as it looks. I learned 90% of my stuff on the job and now I am here to share it with you. This guide will be filled with links and references so explore to your heart’s desire.
 
 ## How do I start?
-# a. Installing Android Studio + Downloading FTC Project
+### a. Installing Android Studio + Downloading FTC Project
 
 The first step is installing Android Studio. You can download it here. Once downloaded, run it and say yes to whatever it asks you.
 
 Next you need to download the custom FIRST base code. You can find the most updated version on their github. Click clone or download -> Download Zip. Extract the file inside of the zip and name it something you will remember.
 
 They have an in-depth setup guide for your android studio here if you get lost.
-# b. Setting Up Workspace
+### b. Setting Up Workspace
 
 Once Android Studio is done doing it’s thing, open the file you downloaded from github.
 Import existing file -> “FolderName”
