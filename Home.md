@@ -1,6 +1,6 @@
 Welcome to the Team-8095 wiki!
 
-This is a work in progress.
+This is a work in progress. Go check out the first introduction!
 
 This link tells you how you can format your own wiki page. [[Link]](https://help.github.com/articles/basic-writing-and-formatting-syntax/)
 
