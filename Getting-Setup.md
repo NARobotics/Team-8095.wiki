@@ -1,0 +1,37 @@
+# What’s going on here?
+
+Welcome to the first edition of the NA programming guide created after the 2018-2019 season. This will *hopefully* get you to the point where you feel confident enough to get out there a start coding. I promise you it’s not as hard as it looks. I learned 90% of my stuff on the job and now I am here to share it with you. This guide will be filled with links and references so explore to your heart’s desire.
+
+## How do I start?
+# a. Installing Android Studio + Downloading FTC Project
+
+The first step is installing Android Studio. You can download it here. Once downloaded, run it and say yes to whatever it asks you.
+
+Next you need to download the custom FIRST base code. You can find the most updated version on their github. Click clone or download -> Download Zip. Extract the file inside of the zip and name it something you will remember.
+
+They have an in-depth setup guide for your android studio here if you get lost.
+# b. Setting Up Workspace
+
+Once Android Studio is done doing it’s thing, open the file you downloaded from github.
+Import existing file -> “FolderName”
+or
+File -> Open -> “FolderName” and click OK
+
+It will run some stuff in the background. Eventually windows will start to pop up in your bottom right corner or in your console (see picture below) asking you to update or import things (gradel needs a lot of additional files that are not contained within your initial download). Click on them and keep progressing through their windows.
+
+
+
+[Image]
+
+Once the popups and error messages have gone away, we can continue. 
+
+Under [ FtcRobotController -> java -> org.first -> external ] double click on the basic iterative op mode. Look at your main window and see if there are red lines under anything. If your screen looks like the picture below (no red lines), then you are good to go. If there are red lines, it means something has not been imported correctly, in which case restart Android Studio and see if it prompts you with any more downloads.
+
+[Image]
+tl;dr - Red lines = you did something wrong
+
+
+
+http://ftctechnh.github.io/ftc_app/doc/javadoc/index.html
+http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+
