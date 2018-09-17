@@ -1,0 +1,1 @@
+[Getting Setup](https://github.com/NARobotics/Team-8095/wiki/Getting-Setup#a-installing-android-studio--downloading-ftc-project)
